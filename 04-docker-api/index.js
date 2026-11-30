@@ -12,13 +12,11 @@ let tasks = [
   { id: 2, title: 'להעלות שרת ראשון', done: false }
 ]
 let nextId = 3
-//1
+
 app.get('/', (req, res) => {
-  res.json({ message: 'Array API is running on Railway' })
+  res.json({ message: 'Docker API is running on Railway' })
 })
-app.get('/api/moshe',(req,res)=>{
-  res.json({message:'Hello Moshe'})
-})
+
 app.get('/api/tasks', (req, res) => {
   res.json(tasks)
 })
